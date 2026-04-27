@@ -1,0 +1,33 @@
+{
+  "name": "runner-playable",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "zip": "cd dist && zip -9 -r ../playable.zip .",
+    "build:zip": "npm run build && npm run zip"
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-pixi-v8": "~4.2.0",
+    "@pixi/core": "^7.4.3",
+    "@pixi/filter-color-matrix": "^7.4.3",
+    "brotli-js": "^1.0.2",
+    "brotli-wasm": "^3.0.1",
+    "canvas-confetti": "^1.9.4",
+    "gsap": "^3.14.2",
+    "howler": "^2.2.4",
+    "pixi.js": "^8.16.0"
+  },
+  "devDependencies": {
+    "@assetpack/core": "^1.7.0",
+    "eslint": "^8.57.1",
+    "prettier": "^3.8.1",
+    "prettier-eslint": "^16.4.2",
+    "rollup-plugin-visualizer": "^7.0.1",
+    "terser": "^5.46.2",
+    "vite": "^5.4.0",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}
